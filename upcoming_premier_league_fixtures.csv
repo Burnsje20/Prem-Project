@@ -1,10 +1,4 @@
 fixture_id,kickoff_utc,season,home_team,away_team,status,source
-5795528,2026-11-29T12:00:00+00:00,2026-27,Everton,Liverpool,Scheduled,fotmob
-5795526,2026-11-29T14:05:00+00:00,2026-27,Brighton,Newcastle,Scheduled,fotmob
-5795527,2026-11-29T14:05:00+00:00,2026-27,Crystal Palace,Hull,Scheduled,fotmob
-5795529,2026-11-29T14:05:00+00:00,2026-27,Fulham,Bournemouth,Scheduled,fotmob
-5795534,2026-11-29T14:05:00+00:00,2026-27,Sunderland,Tottenham,Scheduled,fotmob
-5795525,2026-11-29T16:30:00+00:00,2026-27,Arsenal,Man City,Scheduled,fotmob
 5795539,2026-12-01T20:00:00+00:00,2026-27,Coventry,Ipswich,Scheduled,fotmob
 5795538,2026-12-02T19:30:00+00:00,2026-27,Chelsea,Crystal Palace,Scheduled,fotmob
 5795540,2026-12-02T19:30:00+00:00,2026-27,Hull,Nottingham,Scheduled,fotmob
