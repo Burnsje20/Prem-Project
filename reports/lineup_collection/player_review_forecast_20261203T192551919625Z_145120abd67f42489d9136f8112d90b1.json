@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "kind": "player_id_review",
+  "instructions": "Verify identities independently, set ea_id, approved=true and review_note. Candidates are not verified. Unapproved rows are never exported.",
+  "source_hashes": {
+    "archives/prospective/forecast_20261203T192551919625Z_145120abd67f42489d9136f8112d90b1.json": "c8003403f1994bd8308262e8eb956f5d84e62154d964df2d8c334a70655f2d9f"
+  },
+  "decisions": [
+    {
+      "fotmob_id": "215168",
+      "names": [
+        "Bernd Leno"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "192563"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "469804",
+      "names": [
+        "Kenny Tete"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "216266"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "540963",
+      "names": [
+        "Sander Berge"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "228092"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "604785",
+      "names": [
+        "Alex Iwobi"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "213655"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "662428",
+      "names": [
+        "Antonee Robinson"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "229348"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "773991",
+      "names": [
+        "Ryan Sessegnon"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "235883"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "839204",
+      "names": [
+        "Omar Marmoush"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "867414",
+      "names": [
+        "Sandro Tonali"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "241096"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "877401",
+      "names": [
+        "Calvin Bassey"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "241436"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "941573",
+      "names": [
+        "Pedro Porro"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "243576"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "966027",
+      "names": [
+        "Conor Gallagher"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "238216"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "974618",
+      "names": [
+        "Jan Paul van Hecke"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "258908"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1052898",
+      "names": [
+        "Destiny Udogie"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "259583"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1073980",
+      "names": [
+        "David Affengruber"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1097466",
+      "names": [
+        "Micky van de Ven"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "264453"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1128945",
+      "names": [
+        "Rodrigo Muniz"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "264337"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1281452",
+      "names": [
+        "Shea Charles"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "276695"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1323305",
+      "names": [
+        "Archie Gray"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "270208"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1341475",
+      "names": [
+        "Anton\u00edn Kinsk\u00fd"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "73580"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1356312",
+      "names": [
+        "Mateus Fernandes"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [
+        "270857"
+      ],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1422593",
+      "names": [
+        "Joshua King"
+      ],
+      "clubs": [
+        "Fulham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    },
+    {
+      "fotmob_id": "1636112",
+      "names": [
+        "Luc\u00e1 Williams-Barnett"
+      ],
+      "clubs": [
+        "Tottenham"
+      ],
+      "fixture_ids": [
+        "5795544"
+      ],
+      "candidate_ea_ids": [],
+      "ea_id": null,
+      "approved": false,
+      "review_note": ""
+    }
+  ]
+}

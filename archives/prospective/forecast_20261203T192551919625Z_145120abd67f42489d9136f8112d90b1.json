@@ -1,0 +1,910 @@
+{
+  "schema_version": 1,
+  "kind": "prospective_forecasts",
+  "captured_at": "2026-12-03T19:25:51.919625+00:00",
+  "run_id": "145120abd67f42489d9136f8112d90b1",
+  "source_hashes": {
+    "epl_predictor/__init__.py": "8f4ce026f1059d696bd9a93cfcfb5c300cabf0f882504039eb8a206acb589fd5",
+    "epl_predictor/appearances.py": "ba412198289f2574cc833b4b0be9a19b2804a4b28117243e3fe99d1e578a81e2",
+    "epl_predictor/boosting.py": "c6244724bf6a189e7c903934f0343c9ac63bd5fe29d40438636d5b78bd499f20",
+    "epl_predictor/collection.py": "85a4a72bbe6df31b605847d975c91ed53a6403326c2ac340dfa6b8913518603b",
+    "epl_predictor/dashboard.py": "391f11fbd3a8f1994ad4972e25d7a99141d3ccbc20e500287ad49d93df83d21a",
+    "epl_predictor/data.py": "cf2f7d431093127abb52fed7fce66d70fa6f3e768d342cab009db91b3c320596",
+    "epl_predictor/evaluation.py": "692c26ab106a2d6804960219c787c3de7209ef2d9c744338cbc085de1ec0238d",
+    "epl_predictor/features.py": "59947b5dd53ceeb6b0089f05fcb074ff14f359ee75d320729a9df4b16fa5d1aa",
+    "epl_predictor/goals.py": "f6a75a1da6f7d24fde8122277e4c31c6696b72e688180f04f2d26640c279c4d5",
+    "epl_predictor/lineups.py": "85db6b1ea9ea8d09f5256c09526a1abf45df5b3b95a716bd4242f8c82c7a810a",
+    "epl_predictor/player_review.py": "35baa477f4b0d9816ff161f83ea6eb7f14163a324b07eb8375cc97001b85fcd3",
+    "epl_predictor/players.py": "48e4b13a3cd3c6558662beff743e1d1bb4ae272b4e3ab02bb460b4b090980ebb",
+    "epl_predictor/predictor.py": "f8de8e1e7c4b92f49d5a19b106f3171339d06e447d3c9beb4b7b20702d86e4f7",
+    "epl_predictor/promotion.py": "2df163c7604b1cd9824ec371c9fa4934a820263ab37a8752150498e01a35d8c4",
+    "epl_predictor/prospective.py": "ba6a4430399aa4593ee5a4c13c0b488eea4fd43bb34747e1cf9cfdcbd120a5bf",
+    "epl_predictor/workflow.py": "1113f42453d57431c8543bc229cff9c9788fcb9be210592d476243bc3d3b89de",
+    "fotmob_client.py": "f1a53da60a92502c102f1ea457e89ebb5c914018fefa7ff2918dab4ea65d4d7c",
+    "hybrid_predictor.py": "9370f833357409ff7bbdd09ef0b3d42a5d88a3adbf7af4c3af459de9012429be",
+    "poisson_distribution.py": "fe01b3f18e5cc0f9fd81bdb37175134ee96e8008a954a3f5729589ce92bccee1",
+    "artifacts/hybrid_v1/championship_history.csv": "210b4bc65cc01dfcdfb492ae1051d845db0c13a566ea4a5ce72f6f82d94e1adc",
+    "artifacts/hybrid_v1/dixon_coles.json": "b4aaf816283eee6788bbbb7c01d13a95d524a8410129b24a26dd2e03689e8a98",
+    "artifacts/hybrid_v1/manifest.json": "8e766ad028b18aac059c33ecf21f7f9c4cb833ef51ca7d96d64021c577c9cecb",
+    "artifacts/hybrid_v1/pl_history.csv": "7a4db6bd71494f0903897e6bcfef99cb145310f8db128a6dbc838921f1136d0f",
+    "artifacts/hybrid_v1/xgb_base.json": "3e91934d9e4e4449889fd93a08ece78317d873fa3ee40ba928fa6f4ddbe1ac24",
+    "artifacts/hybrid_v1/xgb_base_promotion.json": "7093fd65b8f9804ebabe7a1b2c727666770f908112fa68f38fb2c86304125407",
+    "artifacts/hybrid_v1/xgb_base_rest.json": "e3f516a5e826504f844c61aded2aac1c219c097c0ddb28f7adb757bb889b41a1",
+    "artifacts/hybrid_v1/xgb_base_xg.json": "fd25bf71486e886fc28ecf25901262ccc8830501d0f9218fb04b839585317850",
+    "artifacts/hybrid_v1/xgb_full.json": "1914dd75ba48f780edc30d263c789bedb3269b5723d7d8ff5ea1c8873f708cff",
+    "fotmob_player_appearances.csv": "6a02099017b7654cddabfbb17ded4d78fb2e6f8394257aa7b0514e7a0d98cd4e",
+    "players.csv": "09ebc78d22b75ac598991aca66058ce559edd5a6ea8eb009e8cc380139f264d1",
+    "upcoming_premier_league_fixtures.csv": "2d41d21436a7f9aafc60ff85c58c6d384ebb5cbe5580030bf62d211239982db8"
+  },
+  "predictions": [
+    {
+      "home_team": "Tottenham",
+      "away_team": "Fulham",
+      "fixture_id": 5795544,
+      "kickoff_utc": "2026-12-03T20:00:00+00:00",
+      "home_win_probability": 0.4103866736259015,
+      "draw_probability": 0.2992774030747904,
+      "away_win_probability": 0.29033592329930813,
+      "most_likely_outcome": "H",
+      "expected_home_goals": 1.2427348333622008,
+      "expected_away_goals": 1.0015924145622768,
+      "most_likely_score": "1-1",
+      "top_five_scorelines": [
+        {
+          "score": "1-1",
+          "probability": 0.13900889862207905
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1246577376747991
+        },
+        {
+          "score": "0-0",
+          "probability": 0.11306952465651851
+        },
+        {
+          "score": "0-1",
+          "probability": 0.09909692406369372
+        },
+        {
+          "score": "2-1",
+          "probability": 0.08198209929606431
+        }
+      ],
+      "both_teams_to_score": 0.4571815523453268,
+      "over_2_5": 0.3891468154849386,
+      "under_2_5": 0.6108531845150614,
+      "probability_units": "fraction (multiply by 100 for percent)",
+      "model": "dixon_coles+starter_form",
+      "data_cutoff": "2026-11-09T00:00:00+00:00",
+      "trained_at": "2026-11-08T23:28:36.921676+00:00",
+      "fallback_reason": null,
+      "promotion_prior_teams": [],
+      "score_distribution": "H/D/A-region reconciliation of goal model; all markets use the same matrix",
+      "player_features_used_in_model": true,
+      "player_model_status": "experimental: one EA snapshot; no dated FotMob appearances; no independent player training/validation split",
+      "player_context": {
+        "Tottenham": {
+          "ea": {
+            "lineups_estimated": true,
+            "talent_proxy": "position_depth",
+            "unknown_positions": 0,
+            "snapshot_available": true,
+            "ea_GK_talent": 76.75,
+            "ea_GK_players": 1,
+            "ea_GK_overall": 77.0,
+            "ea_DEF_talent": 80.33333333333333,
+            "ea_DEF_players": 3,
+            "ea_DEF_overall": 82.0,
+            "ea_MID_talent": 84.0,
+            "ea_MID_players": 3,
+            "ea_MID_overall": 82.66666666666667,
+            "ea_ATT_talent": 75.99999999999999,
+            "ea_ATT_players": 3,
+            "ea_ATT_overall": 77.0
+          },
+          "fotmob": {
+            "lineups_estimated": true,
+            "rated_players": 25,
+            "fm_GK_form": 6.845850643875069,
+            "fm_DEF_form": 7.104645913918722,
+            "fm_MID_form": 7.053112075240856,
+            "fm_ATT_form": 7.027373438159154,
+            "fm_team_form": 7.048321888850728
+          }
+        },
+        "Fulham": {
+          "ea": {
+            "lineups_estimated": true,
+            "talent_proxy": "position_depth",
+            "unknown_positions": 0,
+            "snapshot_available": true,
+            "ea_GK_talent": 79.0,
+            "ea_GK_players": 1,
+            "ea_GK_overall": 79.0,
+            "ea_DEF_talent": 77.73333333333333,
+            "ea_DEF_players": 3,
+            "ea_DEF_overall": 79.0,
+            "ea_MID_talent": 78.73333333333333,
+            "ea_MID_players": 3,
+            "ea_MID_overall": 78.66666666666667,
+            "ea_ATT_talent": 70.33333333333333,
+            "ea_ATT_players": 3,
+            "ea_ATT_overall": 71.0
+          },
+          "fotmob": {
+            "lineups_estimated": true,
+            "rated_players": 22,
+            "fm_GK_form": 6.833458039462682,
+            "fm_DEF_form": 6.961533640400354,
+            "fm_MID_form": 7.1061087847868025,
+            "fm_ATT_form": 6.940461242322602,
+            "fm_team_form": 6.993502510210011
+          }
+        }
+      },
+      "explanation_inputs": {
+        "goal_model_home_log_advantage": 0.21708291173332495,
+        "pre_match_elo_difference": -39.52192682488749,
+        "home_prior_league_matches": 276,
+        "away_prior_league_matches": 200,
+        "interpretation": "Observed inputs and fitted coefficients; not a causal attribution"
+      },
+      "evaluation": {
+        "selection": {
+          "matches": 380,
+          "log_loss": 0.9746605156306195,
+          "brier": 0.5828390055000492,
+          "accuracy": 0.5210526315789473,
+          "calibration_ece": 0.03864373781952092
+        },
+        "test": {
+          "model": "dixon_coles",
+          "phase": "test",
+          "matches": 380,
+          "log_loss": 1.037000361761227,
+          "brier": 0.6247041846237398,
+          "accuracy": 0.46842105263157896,
+          "calibration_ece": 0.046038591896550546,
+          "score_log_loss": 2.8999564721627005,
+          "exact_score_accuracy": 0.10526315789473684,
+          "selected": true
+        }
+      },
+      "live_lineup_context": {
+        "status": "available",
+        "used_in_model": true,
+        "reason": null,
+        "snapshot": {
+          "fixture_id": 5795544,
+          "source": "fotmob",
+          "fetched_at": "2026-12-03T19:25:51.757536+00:00",
+          "kickoff_utc": "2026-12-03T20:00:00+00:00",
+          "provider_lineup_type": "standard",
+          "status": "prematch",
+          "home": {
+            "team": "Tottenham",
+            "team_id": 8586,
+            "status": "provided_unverified",
+            "starters": [
+              {
+                "player_id": "1341475",
+                "name": "Anton\u00edn Kinsk\u00fd"
+              },
+              {
+                "player_id": "941573",
+                "name": "Pedro Porro"
+              },
+              {
+                "player_id": "974618",
+                "name": "Jan Paul van Hecke"
+              },
+              {
+                "player_id": "1097466",
+                "name": "Micky van de Ven"
+              },
+              {
+                "player_id": "1052898",
+                "name": "Destiny Udogie"
+              },
+              {
+                "player_id": "1323305",
+                "name": "Archie Gray"
+              },
+              {
+                "player_id": "867414",
+                "name": "Sandro Tonali"
+              },
+              {
+                "player_id": "1356312",
+                "name": "Mateus Fernandes"
+              },
+              {
+                "player_id": "966027",
+                "name": "Conor Gallagher"
+              },
+              {
+                "player_id": "839204",
+                "name": "Omar Marmoush"
+              },
+              {
+                "player_id": "1636112",
+                "name": "Luc\u00e1 Williams-Barnett"
+              }
+            ]
+          },
+          "away": {
+            "team": "Fulham",
+            "team_id": 9879,
+            "status": "provided_unverified",
+            "starters": [
+              {
+                "player_id": "215168",
+                "name": "Bernd Leno"
+              },
+              {
+                "player_id": "469804",
+                "name": "Kenny Tete"
+              },
+              {
+                "player_id": "1073980",
+                "name": "David Affengruber"
+              },
+              {
+                "player_id": "877401",
+                "name": "Calvin Bassey"
+              },
+              {
+                "player_id": "662428",
+                "name": "Antonee Robinson"
+              },
+              {
+                "player_id": "540963",
+                "name": "Sander Berge"
+              },
+              {
+                "player_id": "1281452",
+                "name": "Shea Charles"
+              },
+              {
+                "player_id": "773991",
+                "name": "Ryan Sessegnon"
+              },
+              {
+                "player_id": "1422593",
+                "name": "Joshua King"
+              },
+              {
+                "player_id": "604785",
+                "name": "Alex Iwobi"
+              },
+              {
+                "player_id": "1128945",
+                "name": "Rodrigo Muniz"
+              }
+            ]
+          }
+        },
+        "model_policy": "Adjusted by FotMob recent starter form (beta=0.1675)",
+        "home": {
+          "starter_count": 11,
+          "matched_count": 0,
+          "coverage": 0.0,
+          "xi_overall": null,
+          "matched_overall": null,
+          "units": {},
+          "same_unit_depth_baseline": null,
+          "rotation_delta": null,
+          "matches": [],
+          "unmatched": [
+            {
+              "player_id": "1341475",
+              "name": "Anton\u00edn Kinsk\u00fd",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "73580"
+              ]
+            },
+            {
+              "player_id": "941573",
+              "name": "Pedro Porro",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "243576"
+              ]
+            },
+            {
+              "player_id": "974618",
+              "name": "Jan Paul van Hecke",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "258908"
+              ]
+            },
+            {
+              "player_id": "1097466",
+              "name": "Micky van de Ven",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "264453"
+              ]
+            },
+            {
+              "player_id": "1052898",
+              "name": "Destiny Udogie",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "259583"
+              ]
+            },
+            {
+              "player_id": "1323305",
+              "name": "Archie Gray",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "270208"
+              ]
+            },
+            {
+              "player_id": "867414",
+              "name": "Sandro Tonali",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "241096"
+              ]
+            },
+            {
+              "player_id": "1356312",
+              "name": "Mateus Fernandes",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "270857"
+              ]
+            },
+            {
+              "player_id": "966027",
+              "name": "Conor Gallagher",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "238216"
+              ]
+            },
+            {
+              "player_id": "839204",
+              "name": "Omar Marmoush",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": []
+            },
+            {
+              "player_id": "1636112",
+              "name": "Luc\u00e1 Williams-Barnett",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": []
+            }
+          ],
+          "identity_policy": "reviewed_id_bridge_only",
+          "baseline_policy": "best available same-unit counts, not a known full-strength XI",
+          "starter_form": {
+            "starter_count": 11,
+            "rated_count": 10,
+            "mean_starter_form": 7.1011,
+            "unit_forms": {
+              "GK": 6.96,
+              "DEF": 7.1397456182367875,
+              "MID": 7.1980245463126264,
+              "ATT": 7.000943396226416
+            },
+            "players": [
+              {
+                "player_id": "1341475",
+                "name": "Anton\u00edn Kinsk\u00fd",
+                "unit": "GK",
+                "form": 6.96,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "941573",
+                "name": "Pedro Porro",
+                "unit": "DEF",
+                "form": 6.787,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "974618",
+                "name": "Jan Paul van Hecke",
+                "unit": "DEF",
+                "form": 7.84,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1097466",
+                "name": "Micky van de Ven",
+                "unit": "DEF",
+                "form": 7.245,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1052898",
+                "name": "Destiny Udogie",
+                "unit": "DEF",
+                "form": 6.687,
+                "sample_matches": 4,
+                "is_default": false
+              },
+              {
+                "player_id": "1323305",
+                "name": "Archie Gray",
+                "unit": "MID",
+                "form": 7.379,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "867414",
+                "name": "Sandro Tonali",
+                "unit": "MID",
+                "form": 7.3,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1356312",
+                "name": "Mateus Fernandes",
+                "unit": "MID",
+                "form": 7.283,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "966027",
+                "name": "Conor Gallagher",
+                "unit": "MID",
+                "form": 6.83,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "839204",
+                "name": "Omar Marmoush",
+                "unit": "ATT",
+                "form": 7.001,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1636112",
+                "name": "Luc\u00e1 Williams-Barnett",
+                "unit": null,
+                "form": 6.8,
+                "sample_matches": 0,
+                "is_default": true
+              }
+            ]
+          }
+        },
+        "away": {
+          "starter_count": 11,
+          "matched_count": 0,
+          "coverage": 0.0,
+          "xi_overall": null,
+          "matched_overall": null,
+          "units": {},
+          "same_unit_depth_baseline": null,
+          "rotation_delta": null,
+          "matches": [],
+          "unmatched": [
+            {
+              "player_id": "215168",
+              "name": "Bernd Leno",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "192563"
+              ]
+            },
+            {
+              "player_id": "469804",
+              "name": "Kenny Tete",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "216266"
+              ]
+            },
+            {
+              "player_id": "1073980",
+              "name": "David Affengruber",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": []
+            },
+            {
+              "player_id": "877401",
+              "name": "Calvin Bassey",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "241436"
+              ]
+            },
+            {
+              "player_id": "662428",
+              "name": "Antonee Robinson",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "229348"
+              ]
+            },
+            {
+              "player_id": "540963",
+              "name": "Sander Berge",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "228092"
+              ]
+            },
+            {
+              "player_id": "1281452",
+              "name": "Shea Charles",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "276695"
+              ]
+            },
+            {
+              "player_id": "773991",
+              "name": "Ryan Sessegnon",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "235883"
+              ]
+            },
+            {
+              "player_id": "1422593",
+              "name": "Joshua King",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": []
+            },
+            {
+              "player_id": "604785",
+              "name": "Alex Iwobi",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "213655"
+              ]
+            },
+            {
+              "player_id": "1128945",
+              "name": "Rodrigo Muniz",
+              "reason": "No reviewed ID link",
+              "candidate_ea_ids": [
+                "264337"
+              ]
+            }
+          ],
+          "identity_policy": "reviewed_id_bridge_only",
+          "baseline_policy": "best available same-unit counts, not a known full-strength XI",
+          "starter_form": {
+            "starter_count": 11,
+            "rated_count": 11,
+            "mean_starter_form": 7.006,
+            "unit_forms": {
+              "GK": 6.92,
+              "DEF": 6.9232815168620645,
+              "MID": 7.274819390515463,
+              "ATT": 6.430769230769231
+            },
+            "players": [
+              {
+                "player_id": "215168",
+                "name": "Bernd Leno",
+                "unit": "GK",
+                "form": 6.92,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "469804",
+                "name": "Kenny Tete",
+                "unit": "DEF",
+                "form": 6.422,
+                "sample_matches": 4,
+                "is_default": false
+              },
+              {
+                "player_id": "1073980",
+                "name": "David Affengruber",
+                "unit": "DEF",
+                "form": 7.34,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "877401",
+                "name": "Calvin Bassey",
+                "unit": "DEF",
+                "form": 7.14,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "662428",
+                "name": "Antonee Robinson",
+                "unit": "DEF",
+                "form": 6.86,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "540963",
+                "name": "Sander Berge",
+                "unit": "MID",
+                "form": 7.209,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1281452",
+                "name": "Shea Charles",
+                "unit": "MID",
+                "form": 7.085,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "773991",
+                "name": "Ryan Sessegnon",
+                "unit": "DEF",
+                "form": 6.854,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1422593",
+                "name": "Joshua King",
+                "unit": "MID",
+                "form": 7.1,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "604785",
+                "name": "Alex Iwobi",
+                "unit": "MID",
+                "form": 7.705,
+                "sample_matches": 5,
+                "is_default": false
+              },
+              {
+                "player_id": "1128945",
+                "name": "Rodrigo Muniz",
+                "unit": "ATT",
+                "form": 6.431,
+                "sample_matches": 5,
+                "is_default": false
+              }
+            ]
+          }
+        }
+      },
+      "baseline_forecast": {
+        "home_win_probability": 0.4010337136799502,
+        "draw_probability": 0.30034371879707755,
+        "away_win_probability": 0.2986225675229722,
+        "expected_home_goals": 1.223095832072173,
+        "expected_away_goals": 1.017674780484379,
+        "most_likely_score": "1-1"
+      },
+      "starter_form_adjustment": {
+        "applied": true,
+        "beta": 0.1675,
+        "home_starter_form": 7.1011,
+        "away_starter_form": 7.006,
+        "form_diff": 0.0951,
+        "home_form_details": {
+          "starter_count": 11,
+          "rated_count": 10,
+          "mean_starter_form": 7.1011,
+          "unit_forms": {
+            "GK": 6.96,
+            "DEF": 7.1397456182367875,
+            "MID": 7.1980245463126264,
+            "ATT": 7.000943396226416
+          },
+          "players": [
+            {
+              "player_id": "1341475",
+              "name": "Anton\u00edn Kinsk\u00fd",
+              "unit": "GK",
+              "form": 6.96,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "941573",
+              "name": "Pedro Porro",
+              "unit": "DEF",
+              "form": 6.787,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "974618",
+              "name": "Jan Paul van Hecke",
+              "unit": "DEF",
+              "form": 7.84,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1097466",
+              "name": "Micky van de Ven",
+              "unit": "DEF",
+              "form": 7.245,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1052898",
+              "name": "Destiny Udogie",
+              "unit": "DEF",
+              "form": 6.687,
+              "sample_matches": 4,
+              "is_default": false
+            },
+            {
+              "player_id": "1323305",
+              "name": "Archie Gray",
+              "unit": "MID",
+              "form": 7.379,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "867414",
+              "name": "Sandro Tonali",
+              "unit": "MID",
+              "form": 7.3,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1356312",
+              "name": "Mateus Fernandes",
+              "unit": "MID",
+              "form": 7.283,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "966027",
+              "name": "Conor Gallagher",
+              "unit": "MID",
+              "form": 6.83,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "839204",
+              "name": "Omar Marmoush",
+              "unit": "ATT",
+              "form": 7.001,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1636112",
+              "name": "Luc\u00e1 Williams-Barnett",
+              "unit": null,
+              "form": 6.8,
+              "sample_matches": 0,
+              "is_default": true
+            }
+          ]
+        },
+        "away_form_details": {
+          "starter_count": 11,
+          "rated_count": 11,
+          "mean_starter_form": 7.006,
+          "unit_forms": {
+            "GK": 6.92,
+            "DEF": 6.9232815168620645,
+            "MID": 7.274819390515463,
+            "ATT": 6.430769230769231
+          },
+          "players": [
+            {
+              "player_id": "215168",
+              "name": "Bernd Leno",
+              "unit": "GK",
+              "form": 6.92,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "469804",
+              "name": "Kenny Tete",
+              "unit": "DEF",
+              "form": 6.422,
+              "sample_matches": 4,
+              "is_default": false
+            },
+            {
+              "player_id": "1073980",
+              "name": "David Affengruber",
+              "unit": "DEF",
+              "form": 7.34,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "877401",
+              "name": "Calvin Bassey",
+              "unit": "DEF",
+              "form": 7.14,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "662428",
+              "name": "Antonee Robinson",
+              "unit": "DEF",
+              "form": 6.86,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "540963",
+              "name": "Sander Berge",
+              "unit": "MID",
+              "form": 7.209,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1281452",
+              "name": "Shea Charles",
+              "unit": "MID",
+              "form": 7.085,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "773991",
+              "name": "Ryan Sessegnon",
+              "unit": "DEF",
+              "form": 6.854,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1422593",
+              "name": "Joshua King",
+              "unit": "MID",
+              "form": 7.1,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "604785",
+              "name": "Alex Iwobi",
+              "unit": "MID",
+              "form": 7.705,
+              "sample_matches": 5,
+              "is_default": false
+            },
+            {
+              "player_id": "1128945",
+              "name": "Rodrigo Muniz",
+              "unit": "ATT",
+              "form": 6.431,
+              "sample_matches": 5,
+              "is_default": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "content_sha256": "f73e20f64b1fb08c82f41b6a1ab4260a52a64d6a8d19e658dde5936f5282311f"
+}
