@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "kind": "player_id_review",
+  "instructions": "Verify identities independently, set ea_id, approved=true and review_note. Candidates are not verified. Unapproved rows are never exported.",
+  "source_hashes": {
+    "archives/prospective/forecast_20261220T160207904933Z_796d7e32e97e49a89d89d06ef26400b1.json": "bb2d28127be6d5a309cf7f358109bb13845e755f2daa92d17bc7f049965e3f70"
+  },
+  "decisions": []
+}
